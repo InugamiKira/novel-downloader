@@ -5,10 +5,12 @@
 // @description    一个可扩展的通用型小说下载器。
 // @description:en An scalable universal novel downloader.
 // @description:ja スケーラブルなユニバーサル小説ダウンローダー。
-// @version        5.2.1260
+// @version        5.2.1294
 // @author         bgme
 // @supportURL     https://github.com/404-novel-project/novel-downloader
 // @include        /^https?:\/\/(?:www\.)?booktoki\d+\.com\/novel\//
+// @include        /^https?:\/\/(?:www\.)?marumaru\d+\.com\/novel\//
+// @include        /^https?:\/\/[\w-]+\.bookkor\.com\//
 // @exclude        *://www.jjwxc.net/onebook.php?novelid=*&chapterid=*
 // @exclude        *://m.yuzhaige.cc/tag/*/
 // @exclude        *://m.yuzhaige.cc/sort/*/
@@ -272,6 +274,7 @@
 // @match          *://novel18.syosetu.com/*/
 // @match          *://novel18.syosetu.com/*
 // @match          *://syosetu.org/novel/*/
+// @match          *://h.syosetu.org/novel/*/
 // @match          *://houhuayuan.vip/*
 // @match          *://zhaoze.vip/*/
 // @match          *://www.myrics.com/novels/*
@@ -287,8 +290,8 @@
 // @match          *://www.cool18.com/bbs4/index.php?*
 // @match          *://www.biquge5200.cc/*_*/
 // @match          *://www.yqxsge.cc/html/*/*/index.html
-// @match          *://www.18kanshu.com/*/*/info.html
-// @match          *://www.18kanshu.com/module/novel/info.php?*
+// @match          *://www.18kanshu.com/*/
+// @match          *://www.18kanshu.com/*/index.html
 // @match          *://www.bixia3.com/txt/*/
 // @match          *://www.xiaoshuowu.com/html/*/*/
 // @match          *://www.xrzww.com/bookdetail/*
@@ -306,6 +309,8 @@
 // @match          *://www.69shuba.com/book/*.htm
 // @match          *://book.xbookcn.net/search/label/*
 // @match          *://new-read.readmoo.com/mooreader/*
+// @match          *://next.readmoo.com/reader/*
+// @match          *://next.readmoo.com/read/*
 // @match          *://www.iqingguo.com/book/detail/?id=*
 // @match          *://www.ywggzy.com/bxwx/*/
 // @match          *://www.piaotia.com/html/*
@@ -317,6 +322,8 @@
 // @match          *://www.mijiashe.com/*/
 // @match          *://www.cddaoyue.cn/book/*
 // @match          *://cddaoyue.cn/book/*
+// @match          *://www.nkwwlkj.cn/book/*
+// @match          *://nkwwlkj.cn/book/*
 // @match          *://www.ttkan.co/novel/chapters/*
 // @match          *://cn.ttkan.co/novel/chapters/*
 // @match          *://tw.ttkan.co/novel/chapters/*
@@ -352,7 +359,7 @@
 // @match          *://www.xiguashuwu.com/book/*/
 // @match          *://www.rmkbr.com/*/*/
 // @match          *://www.fdhxs.com/*/*/
-// @match          *://www.alicesw.com/novel/*.html
+// @match          *://www.alicesw.com/books/*
 // @match          *://pornhulu.com/novel/*.html
 // @match          *://xn--yhqvcx66l.xnxnxn7.xyz/novel/*.html
 // @match          *://321dh.org/novel/*.html
@@ -453,6 +460,7 @@
 // @connect        qingoo.cn
 // @connect        sundung.com
 // @connect        cddaoyue.cn
+// @connect        nkwwlkj.cn
 // @connect        ttkan.co
 // @connect        bg3.co
 // @connect        wanbengo.com
@@ -488,12 +496,12 @@
 // @require        https://unpkg.com/crypto-js@4.2.0/crypto-js.js#sha512-XRbFQ+ZhXm1gOO0z66M5IEMivMr+rXWYM9DrNkqgpGQ29XY7/E9PVov++wzIXa2Lt4Zv2gLDi3f1UKFlL60HFQ==
 // @require        https://unpkg.com/fflate@0.8.2/umd/index.js#sha512-8l6PLZDUdQBuIjsM0vEKUCup9KP+EsB6NlvUtFrDneI1JoIvIJGmxIoiq0qnA31BeKdAwYcTk0TQg71AX9HgRA==
 // @require        https://unpkg.com/nunjucks@3.2.4/browser/nunjucks.min.js#sha512-YvU0oaPCJSOIFni9rIOthOs5GgtU5kNZMKQG/Nt33t/H9g/1+TK7KJuMsCZS6v4O3+x253OZlTzPryrUtxxORw==
-// @require        https://unpkg.com/vue@3.3.13/dist/vue.global.prod.js#sha512-BR1xH5zlomzRP22mtARVL6Ubbk6oYFfbrFhpVI12zsJtaXfSRIHkxjpKYi38WZ6ZoBF68KKDm33shrPIMPSPQw==
-// @require        https://unpkg.com/onnxruntime-web@1.22.0/dist/ort.min.js#sha512-at7pWj/BAyQT89+V/9BiuAa/WeHjsf87fLwrcgD+uzlgsvM8/kgKOgHV/xxzcWiB98XvSTezWc0bgKjCqZwjGw==
+// @require        https://unpkg.com/vue@3.5.42/dist/vue.global.prod.js#sha512-rmv6zSa4bc8gjfM2mR+Lppf91rc2jJrwDq9aqt1IcHRgT3yXznKuvvlCX/z5t0/NqegnQ2vx1nXlgDzaBIjxpQ==
+// @require        https://unpkg.com/onnxruntime-web@1.29.0/dist/ort.min.js#sha512-O3BbA5uZhM6ATApSTkMmi70Te3w4/3j51h5ZGRlkkI0TxbBxbhksiKz/71oXKnJcpprKakMdNw3/V8239qLAhg==
 // @require        https://unpkg.com/@oovz/esearch-ocr/dist/eSearchOCR.umd.js#sha512-UvCk39TnG39qAlff1bfsl3J5s8TrKVkNN14cyf2cDmnON+VOWZvHxYmFIvbw/GRmLz0M2CLs/oaVDdwuG5WS7Q==
 // @require        https://unpkg.com/@techstark/opencv-js@4.11.0-release.1/dist/opencv.js#sha512-6Rb1LoaC9dHPLtrQhND5lLcLe2u3hh92yKTvIRQkMSj2A1EDhK0O4aptnEXAuKQcKtKZwACDoQnrrEKCFt5WdA==
-// @require        https://unpkg.com/mdui@2/mdui.global.js#sha512-pVCG7X/2X4pMmIFT+0w0HX6XjT26xcSxH6jNLOI0Sv3lzd9s3sVZFnS6GUk8ZWcVtqF3kZ6yQcJDZDuXcbM25w==
-// @require        https://unpkg.com/css-tree@2.3.1/dist/csstree.js#sha512-Jm1Qn5EKWSQbtoTcblfyyd5ZTxxxTmiDeQGhOgduS6hZQfPO80Or5Q2JRIM7jjPedHHMf5DE6FnZHZmG6PCMdA==
+// @require        https://unpkg.com/mdui@2.1.5/mdui.global.js#sha512-JXX5f5Csr62LbfRa/yYLlRSxgDluAEUzhBnRb4qNqKNl63gYbgdIbHYjU1hEIgOWWoHBeNO0c4o6bbB3yFxa6g==
+// @require        https://unpkg.com/css-tree@3.2.1/dist/csstree.js#sha512-oR2ZQO0gDIenO6fHsjyERRpiNps3943R8j14zqlx+CSwjSsKNoibBm2CYXJYup/XAPqapNrfaAZTcWgS/8DJmw==
 // @run-at         document-start
 // @updateURL      https://github.com/yingziwu/novel-downloader/raw/gh-pages/bundle-greasyfork.meta.js
 // ==/UserScript==
